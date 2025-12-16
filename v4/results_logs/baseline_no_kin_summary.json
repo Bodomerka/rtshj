@@ -1,0 +1,35 @@
+{
+  "run_name": "baseline_no_kin",
+  "timestamp": "2025-12-16T08:50:53.696064",
+  "config": {
+    "seed": 42,
+    "kin_mode": "none",
+    "kin_reward_coef": 0.0,
+    "n_envs": 1024,
+    "n_agents": 8,
+    "total_timesteps": 50000000
+  },
+  "performance": {
+    "train_time_seconds": 60.58214855194092,
+    "train_time_minutes": 1.009702475865682,
+    "total_steps": 399507456,
+    "steps_per_second": 6594474.86675843
+  },
+  "final_metrics": {
+    "episode_return": 120.5469741821289,
+    "total_shares": 0.0,
+    "total_sacrifices": 0.0,
+    "total_altruistic": 0.0,
+    "kin_help": 0.0,
+    "nonkin_help": 0.0,
+    "kin_preference_percent": 0,
+    "policy_loss": -0.00013328780187293887,
+    "value_loss": 0.004164018668234348,
+    "entropy": 0.11066931486129761
+  },
+  "training_curve": {
+    "start_return": 125.55449676513672,
+    "max_return": 137.954833984375,
+    "final_return": 120.5469741821289
+  }
+}

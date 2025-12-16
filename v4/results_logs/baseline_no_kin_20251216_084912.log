@@ -1,0 +1,116 @@
+
+================================================================================
+  TRAINING LOG
+  Started: 2025-12-16 08:49:12
+  Log file: logs/baseline_no_kin_20251216_084912.log
+================================================================================
+
+
+======================================================================
+   EMERGENCE OF ALTRUISM - GPU-Native MARL Training
+======================================================================
+
+[Configuration]
+  Seed:              42
+
+[Environment]
+  Grid size:         16x16
+  Agents:            8
+  Max steps:         1000
+  View size:         7x7
+
+[Kin Selection]
+  Mode:              none
+  Kin reward coef:   0.0
+
+[Training]
+  Parallel envs:     1,024
+  Total timesteps:   50,000,000
+  Horizon:           128
+  Minibatches:       8
+  Epochs:            4
+  Learning rate:     0.0003
+  Gamma:             0.99
+  GAE lambda:        0.95
+  Clip epsilon:      0.2
+  Entropy coef:      0.01
+  Value coef:        0.5
+  Group reward:      False
+
+[Scale]
+  Updates:           381
+  Batch size:        131,072
+  Steps per update:  1,048,576
+  Config saved to: logs/baseline_no_kin_config.json
+  Log directory:     logs/
+
+[Device]
+  JAX devices:       [CudaDevice(id=0)]
+  GPU detected - training will be fast!
+  Checkpoints:       checkpoints/baseline_no_kin/
+
+[Compilation]
+  JIT compiling training step...
+  Running warm-up compilation...
+  Compilation time:  25.63s
+
+[Training]
+  Started at:        2025-12-16 08:49:44
+  [1/8]  13.1% | return=  106.1 | kin=585.4 | nonkin=  0.0 | SPS=8,362,104  [2/8]  26.2% | return=  115.3 | kin=  0.5 | nonkin=  0.0 | SPS=4,457,490  [3/8]  39.4% | return=  116.1 | kin=  0.0 | nonkin=  0.0 | SPS=5,296,457  [4/8]  52.5% | return=  116.3 | kin=  0.0 | nonkin=  0.0 | SPS=5,846,758  [5/8]  65.6% | return=  116.8 | kin=  0.0 | nonkin=  0.0 | SPS=6,235,326  [6/8]  78.7% | return=  117.5 | kin=  0.0 | nonkin=  0.0 | SPS=6,523,939  [7/8]  91.9% | return=  117.6 | kin=  0.0 | nonkin=  0.0 | SPS=6,746,190  [8/8] 100.0% | return=  118.2 | kin=  0.0 | nonkin=  0.0 | SPS=6,594,535
+
+======================================================================
+                        TRAINING COMPLETED
+======================================================================
+
+[Performance]
+  Training time:     60.58s (1.0 min)
+  Total steps:       399,507,456
+  Steps per second:  6,594,475
+
+[Final Metrics]
+  Episode return:    120.547
+  Policy loss:       -0.0001
+  Value loss:        0.0042
+  Entropy:           0.1107
+
+[Altruism Metrics]
+  Total shares:      0.0
+  Total sacrifices:  0.0
+  Total altruistic:  0.0
+
+[Kin vs Non-Kin Help]
+  Kin help:          0.0
+  Non-kin help:      0.0
+
+[Training Progress]
+  Start return:      125.554
+  Max return:        137.955
+  Final return:      120.547
+
+[Checkpoint]
+  Saved to:          checkpoints/baseline_no_kin/
+
+[Metrics]
+  Saved to:          checkpoints/results/baseline_no_kin_metrics.npz
+
+[Evaluation]
+  Running 10 deterministic episodes...
+  Episode return:    1157.67
+  Episode length:    1000.0
+  Altruism rate:     0.0000 (0.00%)
+  Survival rate:     100.00%
+  Eval saved to:     checkpoints/results/baseline_no_kin_eval.npz
+  Summary saved to: logs/baseline_no_kin_summary.json
+
+======================================================================
+  Finished at: 2025-12-16 08:50:53
+======================================================================
+
+  Log saved to: logs/baseline_no_kin_20251216_084912.log
+
+
+================================================================================
+  LOG COMPLETED
+  Finished: 2025-12-16 08:50:53
+  Duration: 0:01:40.734250
+================================================================================

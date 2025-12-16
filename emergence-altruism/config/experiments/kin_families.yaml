@@ -1,0 +1,16 @@
+# Kin Selection with Families (hierarchical)
+# Expected: Hierarchical altruism patterns
+
+defaults:
+  - ../default
+
+kin:
+  mode: "tags"
+  tag_dim: 16
+  tag_init: "families"
+  n_clusters: 2
+  within_cluster_std: 0.05  # Tighter within-family similarity
+  kin_coef: 0.5
+
+training:
+  group_reward: false

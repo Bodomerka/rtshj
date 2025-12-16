@@ -1,0 +1,13 @@
+# Baseline: No kin selection, no group reward
+# Expected: Low altruism rate (~5%)
+
+defaults:
+  - ../default
+
+kin:
+  mode: "none"
+  kin_coef: 0.0
+
+training:
+  group_reward: false
+  group_coef: 0.0

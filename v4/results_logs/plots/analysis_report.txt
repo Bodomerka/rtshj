@@ -1,0 +1,28 @@
+======================================================================
+  EMERGENCE OF ALTRUISM - EXPERIMENT RESULTS
+======================================================================
+
+## Key Findings
+
+### 1. Kin Selection Enables Altruism
+   - Baseline (no kin):  0.0 altruistic acts
+   - Kin selection:      1474.8 altruistic acts
+   - Increase:           1474824x more altruism
+
+### 2. Kin Discrimination
+   - Kin help:           3754.9
+   - Non-kin help:       668.9
+   - Kin preference:     84.9%
+   - Kin/Non-kin ratio:  5.6x more help to kin
+
+### 3. Collective Benefit
+   - Baseline return:    120.5
+   - Kin selection:      2468.1
+   - Improvement:        20.5x
+
+### 4. Hamilton's Rule Confirmed
+   - r × B > C (relatedness × benefit > cost)
+   - Agents learned to preferentially help relatives
+   - This matches biological kin selection theory
+
+======================================================================

@@ -1,0 +1,35 @@
+{
+  "run_name": "kin_tags_0.75_full",
+  "timestamp": "2025-12-16T10:00:32.018360",
+  "config": {
+    "seed": 42,
+    "kin_mode": "tags",
+    "kin_reward_coef": 0.75,
+    "n_envs": 1024,
+    "n_agents": 8,
+    "total_timesteps": 50000000
+  },
+  "performance": {
+    "train_time_seconds": 61.41005825996399,
+    "train_time_minutes": 1.0235009709993999,
+    "total_steps": 399507456,
+    "steps_per_second": 6505570.379184237
+  },
+  "final_metrics": {
+    "episode_return": 1893.02734375,
+    "total_shares": 0.0009765625,
+    "total_sacrifices": 1464.8818359375,
+    "total_altruistic": 1464.8828125,
+    "kin_help": 3791.830078125,
+    "nonkin_help": 602.81591796875,
+    "kin_preference_percent": 86.28294705638243,
+    "policy_loss": -0.0003518089069984853,
+    "value_loss": 95.21617126464844,
+    "entropy": 0.806031346321106
+  },
+  "training_curve": {
+    "start_return": 612.565673828125,
+    "max_return": 2055.850830078125,
+    "final_return": 1893.02734375
+  }
+}

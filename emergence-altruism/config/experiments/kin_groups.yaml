@@ -1,0 +1,13 @@
+# Hard Group Assignment
+# Expected: Strongest in-group bias
+
+defaults:
+  - ../default
+
+kin:
+  mode: "groups"
+  n_groups: 2
+  kin_coef: 0.5
+
+training:
+  group_reward: false

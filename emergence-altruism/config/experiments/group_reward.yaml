@@ -1,0 +1,13 @@
+# Group Reward (no kin selection)
+# Expected: Increased altruism, no kin preference
+
+defaults:
+  - ../default
+
+kin:
+  mode: "none"
+  kin_coef: 0.0
+
+training:
+  group_reward: true
+  group_coef: 0.3

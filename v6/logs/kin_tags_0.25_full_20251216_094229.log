@@ -1,0 +1,120 @@
+
+================================================================================
+  TRAINING LOG
+  Started: 2025-12-16 09:42:29
+  Log file: logs/kin_tags_0.25_full_20251216_094229.log
+================================================================================
+
+
+======================================================================
+   EMERGENCE OF ALTRUISM - GPU-Native MARL Training
+======================================================================
+
+[Configuration]
+  Seed:              42
+
+[Environment]
+  Grid size:         16x16
+  Agents:            8
+  Max steps:         1000
+  View size:         7x7
+
+[Kin Selection]
+  Mode:              tags
+  Tag dim:           16
+  Tag init:          clusters
+  Clusters:          2
+  Kin reward coef:   0.25
+
+[Training]
+  Parallel envs:     1,024
+  Total timesteps:   50,000,000
+  Horizon:           128
+  Minibatches:       8
+  Epochs:            4
+  Learning rate:     0.0003
+  Gamma:             0.99
+  GAE lambda:        0.95
+  Clip epsilon:      0.2
+  Entropy coef:      0.01
+  Value coef:        0.5
+  Group reward:      False
+
+[Scale]
+  Updates:           381
+  Batch size:        131,072
+  Steps per update:  1,048,576
+  Config saved to: logs/kin_tags_0.25_full_config.json
+  Log directory:     logs/
+
+[Device]
+  JAX devices:       [CudaDevice(id=0)]
+  GPU detected - training will be fast!
+  Checkpoints:       checkpoints/kin_tags_0.25_full/
+
+[Compilation]
+  JIT compiling training step...
+  Running warm-up compilation...
+  Compilation time:  26.31s
+
+[Training]
+  Started at:        2025-12-16 09:43:02
+  [1/8]  13.1% | return=  586.0 | kin=7273.5 | nonkin=2331.2 | SPS=8,298,395  [2/8]  26.2% | return=  730.6 | kin=9928.9 | nonkin=1652.8 | SPS=4,312,678  [3/8]  39.4% | return=  757.8 | kin=10071.5 | nonkin=810.9 | SPS=5,156,284  [4/8]  52.5% | return=  783.9 | kin=10686.7 | nonkin=651.8 | SPS=5,714,924  [5/8]  65.6% | return=  795.4 | kin=10745.4 | nonkin=558.6 | SPS=6,111,708  [6/8]  78.7% | return=  782.9 | kin=10347.3 | nonkin=610.3 | SPS=6,409,147  [7/8]  91.9% | return=  788.4 | kin=10795.5 | nonkin=615.6 | SPS=6,639,057  [8/8] 100.0% | return=  782.9 | kin=10372.1 | nonkin=460.4 | SPS=6,498,086
+
+======================================================================
+                        TRAINING COMPLETED
+======================================================================
+
+[Performance]
+  Training time:     61.48s (1.0 min)
+  Total steps:       399,507,456
+  Steps per second:  6,498,027
+
+[Final Metrics]
+  Episode return:    763.362
+  Policy loss:       -0.0001
+  Value loss:        14.6931
+  Entropy:           0.4874
+
+[Altruism Metrics]
+  Total shares:      0.0
+  Total sacrifices:  1474.0
+  Total altruistic:  1474.0
+
+[Kin vs Non-Kin Help]
+  Kin help:          4090.5
+  Non-kin help:      331.6
+  Kin preference:    92.5% (higher = more help to kin)
+
+[Training Progress]
+  Start return:      287.853
+  Max return:        841.915
+  Final return:      763.362
+
+[Checkpoint]
+  Saved to:          checkpoints/kin_tags_0.25_full/
+
+[Metrics]
+  Saved to:          checkpoints/results/kin_tags_0.25_full_metrics.npz
+
+[Evaluation]
+  Running 10 deterministic episodes...
+  Episode return:    4687.12
+  Episode length:    1000.0
+  Altruism rate:     0.6948 (69.48%)
+  Survival rate:     73.75%
+  Eval saved to:     checkpoints/results/kin_tags_0.25_full_eval.npz
+  Summary saved to: logs/kin_tags_0.25_full_summary.json
+
+======================================================================
+  Finished at: 2025-12-16 09:44:14
+======================================================================
+
+  Log saved to: logs/kin_tags_0.25_full_20251216_094229.log
+
+
+================================================================================
+  LOG COMPLETED
+  Finished: 2025-12-16 09:44:14
+  Duration: 0:01:45.080160
+================================================================================

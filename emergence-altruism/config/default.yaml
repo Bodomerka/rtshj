@@ -1,0 +1,52 @@
+# Default configuration for altruism MARL experiments
+
+env:
+  grid_size: 16
+  n_agents: 8
+  view_size: 7
+  max_steps: 500
+  resource_respawn_rate: 0.01
+  initial_health: 10.0
+  initial_resources: 0.0
+  health_decay_rate: 0.01
+  harvest_amount: 1.0
+  share_amount: 1.0
+  sacrifice_hp_cost: 1.0
+  sacrifice_hp_benefit: 2.0
+
+kin:
+  mode: "tags"
+  tag_dim: 16
+  tag_init: "clusters"
+  n_clusters: 2
+  within_cluster_std: 0.1
+  n_groups: 2
+  kin_coef: 0.5
+
+training:
+  n_envs: 1024
+  total_timesteps: 50000000
+  t_horizon: 128
+  n_minibatches: 8
+  n_epochs: 4
+  lr: 3e-4
+  gamma: 0.99
+  gae_lambda: 0.95
+  clip_eps: 0.2
+  ent_coef: 0.01
+  vf_coef: 0.5
+  max_grad_norm: 0.5
+  group_reward: false
+  group_coef: 0.1
+  log_freq: 10
+  save_freq: 100
+  wandb_project: "altruism-marl"
+  checkpoint_dir: "checkpoints"
+
+network:
+  cnn_channels: [32, 64]
+  cnn_kernel_size: 3
+  hidden_dim: 128
+  n_actions: 8
+
+seed: 42
